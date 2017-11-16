@@ -1,5 +1,5 @@
 # Menu
 
-* ### [Sub Section 1](http://www.somepage.com)
+* ### [Sub Section 1](Page-1)
     * Page 1
     * Page 2 
